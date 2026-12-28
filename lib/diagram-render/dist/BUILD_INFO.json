@@ -1,0 +1,14 @@
+{
+  "name": "gstack-diagram-render",
+  "sha256": "dcf5ad1d24cc5f6293104e89b25d40712c128d9a34b9d76d21105ff52acb74dc",
+  "srcSha256": "c52d59d7323d116f1e5a9b784a367b0172a46d7509f0670503fd72044c753138",
+  "bytes": 7919664,
+  "bunVersion": "1.4.4",
+  "deps": {
+    "@excalidraw/excalidraw": "0.18.1",
+    "@excalidraw/mermaid-to-excalidraw": "2.2.2",
+    "mermaid": "11.16.1",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}
